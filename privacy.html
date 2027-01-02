@@ -28,7 +28,7 @@
 <header><div>
 <p><a href="index.html">Passon</a></p>
 <h1>Privacy policy</h1>
-<p>For the Passon app for Android. Last changed on 30 December 2026.</p>
+<p>For the Passon app for Android. Last changed on 2 January 2027.</p>
 </div></header>
 <main>
 <h2>In short</h2>
@@ -43,19 +43,30 @@
   <li><strong>What Passon accesses:</strong> its own hidden app storage in your Google Drive (the permission <code>drive.appdata</code>). It cannot see, change or delete any other file in your Drive.</li>
   <li><strong>What it is used for:</strong> uploading encrypted copies of your vault and downloading the copies made by your other devices. Nothing else.</li>
   <li><strong>What is stored there:</strong> one encrypted vault file for each device. The encryption happens on your phone before the upload. Google cannot read the contents, but it can see the size of the files, when they change and how many there are.</li>
-  <li><strong>Signing in:</strong> Google's own sign-in on your phone handles your account. Passon never sees your Google password. It receives a short-lived access key and does not save it.</li>
+  <li><strong>Signing in:</strong> Google's own sign-in on your phone handles your account. Passon never sees your Google password. It receives a short-lived access key and does not save it. It also asks Google for the email address of the account you chose, so that it keeps using that account. The address is kept only on your phone, protected by the phone's secure hardware, until you choose <strong>Disconnect from Google</strong> or delete the copies.</li>
   <li><strong>Sharing:</strong> data from your Google account is not shared with, sold to or transferred to anyone, and is not used for adverts or to train AI models. The developer cannot see it.</li>
 </ul>
 <p>Passon's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+
+<h2>Dropbox</h2>
+<p>This applies only if you turn on sync with Dropbox.</p>
+<ul>
+  <li><strong>What Passon accesses:</strong> its own folder in your Dropbox, below Apps. It cannot see, change or delete any other file there.</li>
+  <li><strong>What is stored there:</strong> one encrypted vault file for each device. The encryption happens on your phone before the upload. Dropbox cannot read the contents, but it can see the size of the files, when they change and how many there are.</li>
+  <li><strong>Signing in:</strong> you sign in on Dropbox's own page in your browser, and Passon never sees your Dropbox password. Passon keeps an access key on your phone, protected by the phone's secure hardware. It keeps the key when you turn sync off, so that you can turn it on again without a new sign-in. When you choose <strong>Disconnect from Dropbox</strong> or delete the copies, it deletes the key and cancels it at Dropbox.</li>
+  <li><strong>Sharing:</strong> data from your Dropbox account is not shared with, sold to or transferred to anyone. The developer cannot see it.</li>
+</ul>
 
 <h2>Importing from Dropbox</h2>
 <p>If you choose to import an old 1Password vault from Dropbox, Passon asks Dropbox for permission to read your files. It uses that permission only to find and read the 1Password vault you choose. It then cancels the permission, and it never saves the access key.</p>
 
 <h2>Keeping and deleting your data</h2>
 <ul>
-  <li><strong>On your phone:</strong> uninstalling Passon deletes the vault on that phone.</li>
+  <li><strong>On your phone:</strong> uninstalling Passon deletes the vault on that phone. So does "Wipe Passon on this phone" in the settings.</li>
   <li><strong>In Google Drive:</strong> the sync screen in Passon has a button that deletes the cloud copies. Turning sync off stops new uploads but leaves the copies there. You can also remove Passon in the Google Drive settings, under Manage apps, which deletes its hidden storage.</li>
-  <li><strong>Access to your Google account:</strong> you can take it back at any time on Google's page for <a href="https://myaccount.google.com/connections">third-party connections</a>.</li>
+  <li><strong>In Dropbox:</strong> the same button deletes the copies there. You can also delete them yourself in the folder of Passon. Dropbox keeps deleted files for some time.</li>
+  <li><strong>Access to your Google account:</strong> choosing <strong>Disconnect from Google</strong> after turning sync off makes Passon on this phone forget the account. Google keeps the permission, which you can take back at any time on Google's page for <a href="https://myaccount.google.com/connections">third-party connections</a>.</li>
+  <li><strong>Access to your Dropbox account:</strong> choosing <strong>Disconnect from Dropbox</strong> after turning sync off ends it. You can also take it back in the Dropbox settings, under <a href="https://www.dropbox.com/account/connected_apps">connected apps</a>.</li>
 </ul>
 
 <h2>Changes</h2>
